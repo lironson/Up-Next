@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
  "parser_version": 2,
- "generated_at": "2026-11-16T20:33:10+00:00",
+ "generated_at": "2026-11-23T22:05:29+00:00",
  "min_storeys": 5,
- "count": 520,
+ "count": 519,
  "by_stage": {
-  "Issued": 520
+  "Issued": 519
  },
  "by_year": {
-  "2017": 54,
+  "2017": 55,
   "2018": 51,
-  "2019": 55,
-  "2020": 40,
-  "2021": 32,
-  "2022": 68,
+  "2019": 54,
+  "2020": 35,
+  "2021": 36,
+  "2022": 63,
   "2023": 52,
-  "2024": 54,
-  "2025": 50,
-  "2026": 64
+  "2024": 59,
+  "2025": 53,
+  "2026": 61
  },
  "by_source": {
-  "City of Vancouver - Issued Building Permits": 520
+  "City of Vancouver - Issued Building Permits": 519
  },
  "footprints": {
-  "parcel": 166,
+  "parcel": 165,
   "placeholder-large-site": 108,
   "parcel-nearest": 239,
   "placeholder": 7
  },
  "sources": {
   "parcels": "ok",
-  "City of Vancouver - Issued Building Permits": "ok (520)",
+  "City of Vancouver - Issued Building Permits": "ok (519)",
   "view_cones": "ok (24)",
   "buildings": {
    "skipped": true,
